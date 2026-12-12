@@ -71,3 +71,25 @@ Seed the database:
 ```bash
 npx prisma db seed
 ```
+
+
+## Screenshots
+
+Application screenshots:
+
+- Homepage and book catalogue
+- User registration and login
+- Book details and reading list
+- Borrowing requests
+- Study-space booking
+
+## Project Links
+
+- GitHub Repository: https://github.com/Amoslove/library-management-system
+- Live Frontend: Add your Netlify URL here.
+- Live Backend: Pending deployment.
+
+## Author
+
+Loveline Amos  
+GitHub: Amoslove
