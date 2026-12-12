@@ -163,7 +163,11 @@ async function main() {
         publishedAt: book.publishedAt,
         genreId: book.genreId,
       },
-      create: book,
+      create: {
+        ...book,
+        isbn: `SEED-${book.title.toUpperCase().replace(/[^A-Z0-9]/g, "-")}`,
+        totalCopies: 5,
+      },
     });
   }
 

@@ -1,54 +1,53 @@
 {
-
   "prisma": {
-
     "seed": "tsx prisma/seed.ts"
-
   },
-
   "name": "api",
-
   "version": "1.0.0",
-
   "description": "",
-
   "main": "index.js",
-
   "scripts": {
-
-    "test": "echo \"Error: no test specified\" && exit 1"
-
+    "start": "nest start",
+    "start:dev": "nest start --watch",
+    "build": "nest build"
   },
-
   "keywords": [],
-
   "author": "",
-
   "license": "ISC",
-
   "type": "commonjs",
-
   "devDependencies": {
-
+    "@nestjs/cli": "^12.0.15",
+    "@types/bcrypt": "^6.0.0",
+    "@types/node": "^26.6.12",
+    "@types/passport-jwt": "^4.0.2",
     "prisma": "^6.19.3",
-
-    "tsx": "^4.23.15"
-
+    "ts-node": "^10.9.2",
+    "tsconfig-paths": "^4.2.0",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3"
   },
-
   "allowScripts": {
-
     "prisma@6.19.3": true,
-
-    "@prisma/engines@6.19.3": true
-
+    "@prisma/engines@6.19.3": true,
+    "bcrypt@6.0.0": true,
+    "@prisma/client@6.19.3": true,
+    "esbuild@0.28.2": true
   },
-
   "dependencies": {
-
-    "@prisma/client": "^6.19.3"
-
+    "@nestjs/common": "^12.6.3",
+    "@nestjs/config": "^12.1.1",
+    "@nestjs/core": "^12.6.3",
+    "@nestjs/jwt": "^12.0.5",
+    "@nestjs/mapped-types": "^12.0.1",
+    "@nestjs/passport": "^12.0.2",
+    "@nestjs/platform-express": "^12.6.3",
+    "@prisma/client": "^6.19.3",
+    "bcrypt": "^6.0.0",
+    "class-transformer": "^0.5.1",
+    "class-validator": "^0.15.1",
+    "passport": "^0.7.0",
+    "passport-jwt": "^4.0.1",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2"
   }
-
 }
-
